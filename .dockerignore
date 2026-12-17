@@ -1,0 +1,6 @@
+node_modules
+.git
+cypress/videos
+cypress/screenshots
+logs-cypress
+evidencias
